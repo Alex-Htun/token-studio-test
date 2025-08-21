@@ -1,0 +1,134 @@
+{
+    "Color": {
+      "Neutral": {
+        "50": {
+          "value": "#ffffff",
+          "type": "color"
+        },
+        "100": {
+          "value": "#dcdbd9",
+          "type": "color"
+        },
+        "300": {
+          "value": "#8c8984",
+          "type": "color"
+        },
+        "600": {
+          "value": "#52504d",
+          "type": "color"
+        },
+        "700": {
+          "value": "#302f2d",
+          "type": "color"
+        },
+        "900": {
+          "value": "#000000",
+          "type": "color"
+        }
+      },
+      "Sand": {
+        "50": {
+          "value": "#faf9f7",
+          "type": "color"
+        },
+        "100": {
+          "value": "#f5f2ee",
+          "type": "color"
+        },
+        "200": {
+          "value": "#efebe6",
+          "type": "color"
+        },
+        "300": {
+          "value": "#ede7de",
+          "type": "color"
+        },
+        "500": {
+          "value": "#e0dad1",
+          "type": "color"
+        },
+        "700": {
+          "value": "#cac6bf",
+          "type": "color"
+        }
+      },
+      "Sky": {
+        "50": {
+          "value": "#ebf2fa",
+          "type": "color"
+        },
+        "300": {
+          "value": "#c2d7f0",
+          "type": "color"
+        },
+        "700": {
+          "value": "#2078de",
+          "type": "color"
+        }
+      },
+      "Yolk": {
+        "600": {
+          "value": "#fecf00",
+          "type": "color"
+        }
+      }
+    },
+    "Numerics": {
+      "2": {
+        "value": 2,
+        "type": "number"
+      },
+      "4": {
+        "value": 4,
+        "type": "number"
+      },
+      "8": {
+        "value": 8,
+        "type": "number"
+      },
+      "12": {
+        "value": 12,
+        "type": "number"
+      },
+      "16": {
+        "value": 16,
+        "type": "number"
+      },
+      "20": {
+        "value": 20,
+        "type": "number"
+      },
+      "24": {
+        "value": 24,
+        "type": "number"
+      },
+      "32": {
+        "value": 32,
+        "type": "number"
+      },
+      "40": {
+        "value": 40,
+        "type": "number"
+      },
+      "48": {
+        "value": 48,
+        "type": "number"
+      },
+      "56": {
+        "value": 56,
+        "type": "number"
+      },
+      "64": {
+        "value": 64,
+        "type": "number"
+      },
+      "72": {
+        "value": 72,
+        "type": "number"
+      },
+      "80": {
+        "value": 80,
+        "type": "number"
+      }
+    }
+  }
