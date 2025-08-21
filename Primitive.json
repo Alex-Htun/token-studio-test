@@ -1,4 +1,137 @@
 {
+  "Color": {
+    "Neutral": {
+      "50": {
+        "value": "#ffffff",
+        "type": "color"
+      },
+      "100": {
+        "value": "#dcdbd9",
+        "type": "color"
+      },
+      "300": {
+        "value": "#8c8984",
+        "type": "color"
+      },
+      "600": {
+        "value": "#52504d",
+        "type": "color"
+      },
+      "700": {
+        "value": "#302f2d",
+        "type": "color"
+      },
+      "900": {
+        "value": "#000000",
+        "type": "color"
+      }
+    },
+    "Sand": {
+      "50": {
+        "value": "#faf9f7",
+        "type": "color"
+      },
+      "100": {
+        "value": "#f5f2ee",
+        "type": "color"
+      },
+      "200": {
+        "value": "#efebe6",
+        "type": "color"
+      },
+      "300": {
+        "value": "#ede7de",
+        "type": "color"
+      },
+      "500": {
+        "value": "#e0dad1",
+        "type": "color"
+      },
+      "700": {
+        "value": "#cac6bf",
+        "type": "color"
+      }
+    },
+    "Sky": {
+      "50": {
+        "value": "#ebf2fa",
+        "type": "color"
+      },
+      "300": {
+        "value": "#c2d7f0",
+        "type": "color"
+      },
+      "700": {
+        "value": "#2078de",
+        "type": "color"
+      }
+    },
+    "Yolk": {
+      "600": {
+        "value": "#fecf00",
+        "type": "color"
+      }
+    }
+  },
+  "Numerics": {
+    "2": {
+      "value": 2,
+      "type": "number"
+    },
+    "4": {
+      "value": 4,
+      "type": "number"
+    },
+    "8": {
+      "value": 8,
+      "type": "number"
+    },
+    "12": {
+      "value": 12,
+      "type": "number"
+    },
+    "16": {
+      "value": 16,
+      "type": "number"
+    },
+    "20": {
+      "value": 20,
+      "type": "number"
+    },
+    "24": {
+      "value": 24,
+      "type": "number"
+    },
+    "32": {
+      "value": 32,
+      "type": "number"
+    },
+    "40": {
+      "value": 40,
+      "type": "number"
+    },
+    "48": {
+      "value": 48,
+      "type": "number"
+    },
+    "56": {
+      "value": 56,
+      "type": "number"
+    },
+    "64": {
+      "value": 64,
+      "type": "number"
+    },
+    "72": {
+      "value": 72,
+      "type": "number"
+    },
+    "80": {
+      "value": 80,
+      "type": "number"
+    }
+  },
+  "Primitive/Mode 1": {
     "Color": {
       "Neutral": {
         "50": {
@@ -131,4 +264,168 @@
         "type": "number"
       }
     }
+  },
+  "Semantic/Mode 1": {
+    "color": {
+      "bg": {
+        "primary": {
+          "value": "{Color.Sand.50}",
+          "type": "color"
+        },
+        "secondary": {
+          "value": "{Color.Sand.100}",
+          "type": "color"
+        },
+        "tertiary": {
+          "value": "{Color.Sand.200}",
+          "type": "color"
+        }
+      },
+      "surface": {
+        "primary": {
+          "value": "{Color.Neutral.50}",
+          "type": "color"
+        },
+        "secondary": {
+          "value": "{Color.Sand.300}",
+          "type": "color"
+        },
+        "selected": {
+          "value": "{Color.Sky.50}",
+          "type": "color"
+        }
+      },
+      "fill": {
+        "white": {
+          "value": "{Color.Neutral.50}",
+          "type": "color"
+        },
+        "theme-light": {
+          "value": "{Color.Sand.200}",
+          "type": "color"
+        },
+        "theme-dark": {
+          "value": "{Color.Sand.500}",
+          "type": "color"
+        },
+        "selected": {
+          "value": "{Color.Sky.300}",
+          "type": "color"
+        },
+        "selected-character": {
+          "value": "{Color.Sky.700}",
+          "type": "color"
+        },
+        "primary": {
+          "value": "{Color.Yolk.600}",
+          "type": "color"
+        }
+      },
+      "characters": {
+        "primary": {
+          "value": "{Color.Neutral.700}",
+          "type": "color"
+        },
+        "subtle": {
+          "value": "{Color.Neutral.600}",
+          "type": "color"
+        },
+        "disable": {
+          "value": "{Color.Neutral.300}",
+          "type": "color"
+        }
+      },
+      "border": {
+        "harsh": {
+          "value": "{Color.Neutral.900}",
+          "type": "color"
+        },
+        "bold": {
+          "value": "{Color.Sand.700}",
+          "type": "color"
+        },
+        "soft": {
+          "value": "{Color.Neutral.100}",
+          "type": "color"
+        }
+      },
+      "Pulse": {
+        "Create": {
+          "value": "#d9e3f8",
+          "type": "color"
+        },
+        "Create-Sub": {
+          "value": "#c2d0ed",
+          "type": "color"
+        },
+        "Collect-Sub": {
+          "value": "#e7d0b1",
+          "type": "color"
+        },
+        "Collect": {
+          "value": "#fae4c8",
+          "type": "color"
+        },
+        "Display-Sub": {
+          "value": "#d7dede",
+          "type": "color"
+        },
+        "Display": {
+          "value": "#e6eded",
+          "type": "color"
+        }
+      }
+    },
+    "Spacing & Sizing": {
+      "xxxs": {
+        "value": "{Numerics.2}",
+        "type": "number"
+      },
+      "xxs": {
+        "value": "{Numerics.4}",
+        "type": "number"
+      },
+      "xs": {
+        "value": "{Numerics.8}",
+        "type": "number"
+      },
+      "sm": {
+        "value": "{Numerics.12}",
+        "type": "number"
+      },
+      "md": {
+        "value": "{Numerics.16}",
+        "type": "number"
+      },
+      "lg": {
+        "value": "{Numerics.24}",
+        "type": "number"
+      },
+      "xl": {
+        "value": "{Numerics.32}",
+        "type": "number"
+      },
+      "xxl": {
+        "value": "{Numerics.40}",
+        "type": "number"
+      },
+      "xxxl": {
+        "value": "{Numerics.48}",
+        "type": "number"
+      },
+      "region-split": {
+        "value": "{Numerics.56}",
+        "type": "number"
+      }
+    }
+  },
+  "$themes": [],
+  "$metadata": {
+    "tokenSetOrder": [
+      "Color",
+      "Numerics",
+      "Primitive/Mode 1",
+      "Semantic/Mode 1"
+    ]
   }
+}
